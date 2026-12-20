@@ -1,0 +1,67 @@
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Food Recall Alert - About</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="about.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <span class="logo">Food Recall Alert</span>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="help.html">Help</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>About Food Recall Alert</h1>
+        <p>Personal, searchable food recall information.</p>
+
+        <div class="row">
+            <div class="card">
+                <h3>The problem</h3>
+                <p>Food recalls are announced constantly, but the information is hard for ordinary people to act on.</p>
+            </div>
+            <div class="card">
+                <h3>Who it's for</h3>
+                <ul>
+                    <li>Families managing food allergies</li>
+                    <li>Parents and caregivers</li>
+                    <li>Small grocers, food banks and cafeterias</li>
+                    <li>Health educators and journalists</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Where the data comes from</h3>
+            <p>openFDA Food Enforcement Reports API (api.fda.gov), U.S. Food and Drug Administration. Recalls are copied into the database when someone presses "Update from FDA" on the dashboard and confirms details with the official FDA notice.</p>
+            <p id="fdaInfo" class="small">Loading dataset info...</p>
+        </div>
+
+        <h2>What the risk levels mean</h2>
+        <div class="row">
+            <div class="card">
+                <span class="badge serious">Serious</span>
+                <p>FDA Class I: could cause serious harm or death.</p>
+            </div>
+            <div class="card">
+                <span class="badge moderate">Moderate</span>
+                <p>FDA Class II: temporary or reversible health effects.</p>
+            </div>
+            <div class="card">
+                <span class="badge low">Low</span>
+                <p>FDA Class III: unlikely to cause health problems.</p>
+            </div>
+        </div>
+
+        <p class="small">Not affiliated with the FDA. Data may lag official announcements.</p>
+    </main>
+</body>
+
+</html>

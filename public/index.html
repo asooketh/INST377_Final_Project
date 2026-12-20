@@ -1,0 +1,81 @@
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Food Recall Alert - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="states.js" defer></script>
+    <script src="dashboard.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <span class="logo">Food Recall Alert</span>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="help.html">Help</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Recall Dashboard</h1>
+
+        <div id="banner" hidden></div>
+
+        <div class="card">
+            <strong>My watchlist</strong>
+            <form class="controls" style="margin: 10px 0 0 0;" onsubmit="addKeyword(); return false;">
+                <input type="text" id="newKeyword" placeholder="Add an allergen, brand or product (ex: peanut)" required>
+                <button type="submit">Add</button>
+            </form>
+            <div id="watchlistChips"></div>
+        </div>
+
+        <form class="controls" onsubmit="loadRecalls(); return false;">
+            <input type="text" id="keyword" placeholder="Search product, brand, or allergen">
+            <select id="risk">
+                <option value="">All risk levels</option>
+                <option value="Class I">Serious</option>
+                <option value="Class II">Moderate</option>
+                <option value="Class III">Low</option>
+            </select>
+            <select id="state">
+                <option value="">All states</option>
+            </select>
+            <label><input type="checkbox" id="onlyWatchlist" onchange="loadRecalls()"> Only my watchlist</label>
+            <button type="submit">Search</button>
+            <button type="button" class="secondary" onclick="syncRecalls()">Update from FDA</button>
+        </form>
+
+        <div id="recallList"></div>
+
+        <h2>Trends</h2>
+        <div class="row">
+            <div class="card"><div class="count-number" id="seriousCount">-</div>Serious (Class I)</div>
+            <div class="card"><div class="count-number" id="moderateCount">-</div>Moderate (Class II)</div>
+            <div class="card"><div class="count-number" id="lowCount">-</div>Low (Class III)</div>
+        </div>
+        <div class="row">
+            <div class="card">
+                <strong>Recalls per month</strong>
+                <canvas id="monthChart"></canvas>
+            </div>
+            <div class="card">
+                <strong>Top recall reasons</strong>
+                <canvas id="reasonChart"></canvas>
+            </div>
+        </div>
+        <div class="card">
+            <strong>Affected states</strong>
+            <p class="small">Bigger circles are states with more recalling firms.</p>
+            <div id="map"></div>
+        </div>
+    </main>
+</body>
+
+</html>
