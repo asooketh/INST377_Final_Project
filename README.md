@@ -18,6 +18,10 @@ Live site: https://inst-377-final-project-self.vercel.app/
 - Desktop: the latest versions of Chrome, Edge, Firefox and Safari.
 - Mobile: iOS Safari and Android Chrome.
 
+## Documentation
+
+Developer manual: docs/developer-manual.md (docs/developer-manual.md)
+
 # Developer Manual
 
 This manual is for developers taking over Food Recall Alert. It assumes you know Node.js, Express and web basics.
