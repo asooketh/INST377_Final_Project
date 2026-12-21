@@ -11,7 +11,7 @@ Food Recall Alert is a web dashboard that turns FDA food recall reports into per
 
 Pages: Dashboard, About and Help.
 
-Live site: 
+Live site: https://inst-377-final-project-self.vercel.app/
 
 ## Target browsers
 
