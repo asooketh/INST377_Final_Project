@@ -20,7 +20,7 @@ Live site: https://inst-377-final-project-self.vercel.app/
 
 ## Documentation
 
-Developer manual: docs/developer-manual.md (docs/developer-manual.md)
+Developer manual: [docs/developer-manual.md](docs/developer-manual.md)
 
 # Developer Manual
 
